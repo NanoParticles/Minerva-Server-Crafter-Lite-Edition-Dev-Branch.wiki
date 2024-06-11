@@ -25,6 +25,8 @@
 + Added Tables for Instances
 + Added InternalData for Minecraft Server Crafter
 
-### *Autosaving is included in the change
-### **Must be created as an Instance first
-### ***Must obtain Modpack from the Curseforge Website or the Curseforge Launcher
+## Footnotes
+
+* Autosaving is included in the change*
+* Must be created as an Instance first**
+* Must obtain Modpack from the Curseforge Website or the Curseforge Launcher***
