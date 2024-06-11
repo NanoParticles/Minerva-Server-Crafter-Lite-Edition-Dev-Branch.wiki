@@ -5,7 +5,7 @@
 * Modified how saving to properties.json works. The old json model was based on what the server directory was set to. Saving is now based on what the instance is set to*
 + Added auto-updates at boot for server types
 * Modified launching to fit the instance based structure.
-- You can still define launch a server from the server directory**
+- You can still launch a server from the server directory**
 + Added support for Curseforge Modpacks(by a technicality)***
 + Added updater for Minecraft Server Crafter
 - Removed altdialog.py
