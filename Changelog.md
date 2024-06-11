@@ -1,7 +1,7 @@
 # v0.0.15 -> v0.2.15
 
-Core Program
-=============
+## Core Program
+
 + Added Instance-base structure
 * Modified how saving to properties.json works. The old json model was based on what the server directory was set to. Saving is now based on what the instance is set to*
 + Added auto-updates at boot for server types
@@ -11,8 +11,8 @@ Core Program
 + Added updater for Minecraft Server Crafter
 - Removed altdialog.py
 
-properties.json
-===============
+## properties.json
+
 - Removed old model
 + Added Identifiers to work with the Instance-based structure
 + Added pointer for exiting the program to point to what was the last instance loaded
@@ -20,8 +20,8 @@ properties.json
 + Added versioning for every user created instances
 + Added Identifier for the properties data per instances-bases
 
-mcsc_data.db
-============
+## mcsc_data.db
+
 + Added Tables for version updates
 + Added Tables for Instances
 + Added InternalData for Minecraft Server Crafter
