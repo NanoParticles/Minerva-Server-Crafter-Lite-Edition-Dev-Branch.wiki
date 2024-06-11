@@ -1,0 +1,31 @@
+# v0.0.15 -> v0.2.15
+
+Core Program
+=============
++ Added Instance-base structure
+* Modified how saving to properties.json works. The old json model was based on what the server directory was set to. Saving is now based on what the instance is set to*
++ Added auto-updates at boot for server types
+* Modified launching to fit the instance based structure.
+- You can still define launch a server from the server directory**
++ Added support for Curseforge Modpacks(by a technicality)***
++ Added updater for Minecraft Server Crafter
+- Removed altdialog.py
+
+properties.json
+===============
+- Removed old model
++ Added Identifiers to work with the Instance-based structure
++ Added pointer for exiting the program to point to what was the last instance loaded
++ Added Identifiers to determine which instances are vanilla or modded
++ Added versioning for every user created instances
++ Added Identifier for the properties data per instances-bases
+
+mcsc_data.db
+============
++ Added Tables for version updates
++ Added Tables for Instances
++ Added InternalData for Minecraft Server Crafter
+
+### *Autosaving is included in the change
+### **Must be created as an Instance first
+### ***Must obtain Modpack from the Curseforge Website or the Curseforge Launcher
