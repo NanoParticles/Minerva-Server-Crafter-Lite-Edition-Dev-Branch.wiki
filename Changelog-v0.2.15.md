@@ -31,4 +31,4 @@
 * Autosaving is included in the change*
 * Must be created as an Instance first**
 * Must obtain Modpack from the Curseforge Website or the Curseforge Launcher***
-* Settings that are under a different name or removed in the final release that was based off of snapshots won't be saved in the current state of the backwards compatibility feature. This is subject to change at a later date****
+* Settings from snapshots that are under a different name or removed in the final release won't be saved in the current state of the backwards compatibility feature. This is subject to change at a later date****
