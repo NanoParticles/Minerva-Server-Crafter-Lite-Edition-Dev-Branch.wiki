@@ -9,6 +9,7 @@
 + Added support for Curseforge Modpacks(by a technicality)***
 + Added updater for Minecraft Server Crafter
 - Removed altdialog.py
++ Added proper implementation of backwards compatibility to historical versions of Minecraft that affected the server.properties(kinda)****  
 
 ## properties.json
 
@@ -30,3 +31,4 @@
 * Autosaving is included in the change*
 * Must be created as an Instance first**
 * Must obtain Modpack from the Curseforge Website or the Curseforge Launcher***
+* Settings that are under a different name or removed in the final release that was based off of snapshots won't be saved in the current state of the backwards compatibility feature. This is subject to change at a later date
