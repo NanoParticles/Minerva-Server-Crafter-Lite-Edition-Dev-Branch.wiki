@@ -9,7 +9,8 @@
 + Added support for Curseforge Modpacks(by a technicality)***
 + Added updater for Minecraft Server Crafter
 - Removed altdialog.py
-+ Added proper implementation of backwards compatibility to historical versions of Minecraft that affected the server.properties(kinda)****  
++ Added proper implementation of backwards compatibility to historical versions of Minecraft that affected the server.properties(kinda)****
+* Program is now thread dependent to avoid GUI hangs. At boot, version updates are in its own thread to process data. While a server is running, 4 threads are being used. One for GUI updates, One for the minecraft server, One for the output of the minecraft server, and one for the input of the minecraft server(when available). When the data is done processing, it terminates that thread automatically and frees up a thread. When available, a return code is given and you will be notified what the return code is. For simplistic, return code of 0 is good, and return code of 1 means there was a error at some point. If you dont get either of those two codes, drop it on the issues tracker.
 
 ## properties.json
 
