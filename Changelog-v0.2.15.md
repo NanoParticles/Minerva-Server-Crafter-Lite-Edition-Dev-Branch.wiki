@@ -25,6 +25,7 @@
 + Added Tables for version updates
 + Added Tables for Instances
 + Added InternalData for Minecraft Server Crafter
++ Added Tables for Curseforge Modpacks
 
 ## Footnotes
 
