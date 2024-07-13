@@ -11,7 +11,7 @@
 - Removed altdialog.py
 + Added proper implementation of backwards compatibility to historical versions of Minecraft that affected the server.properties(kinda)****
 * Program is now thread dependent to avoid GUI hangs. At boot, version updates are in its own thread to process data. While a server is running, 4 threads are being used. One for GUI updates, One for the minecraft server, One for the output of the minecraft server, and one for the input of the minecraft server(when available). When the data is done processing, it terminates that thread automatically and frees up a thread. When available, a return code is given and you will be notified what the return code is. For simplistic, return code of 0 is good. If you dont get that return code, drop it on the issues tracker.
-* Database connection to the database no longer opens on the main thread. Its now created when its needed per function, then process the data queries and handles cursor and database connection termination independently within the function
+* Database connection to the mcsc_data.db no longer opens on the main thread. Its now created when its needed per function, then process the data queries and handles cursor and database connection termination independently within the function
 
 ## properties.json
 
