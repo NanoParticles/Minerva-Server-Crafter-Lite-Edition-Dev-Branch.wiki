@@ -10,7 +10,8 @@
 + Added updater for Minecraft Server Crafter
 - Removed altdialog.py
 + Added proper implementation of backwards compatibility to historical versions of Minecraft that affected the server.properties(kinda)****
-* Program is now thread dependent to avoid GUI hangs. At boot, version updates are in its own thread to process data. While a server is running, 4 threads are being used. One for GUI updates, One for the minecraft server, One for the output of the minecraft server, and one for the input of the minecraft server(when available). When the data is done processing, it terminates that thread automatically and frees up a thread. When available, a return code is given and you will be notified what the return code is. For simplistic, return code of 0 is good, and return code of 1 means there was a error at some point. If you dont get either of those two codes, drop it on the issues tracker.
+* Program is now thread dependent to avoid GUI hangs. At boot, version updates are in its own thread to process data. While a server is running, 4 threads are being used. One for GUI updates, One for the minecraft server, One for the output of the minecraft server, and one for the input of the minecraft server(when available). When the data is done processing, it terminates that thread automatically and frees up a thread. When available, a return code is given and you will be notified what the return code is. For simplistic, return code of 0 is good. If you dont get that return code, drop it on the issues tracker.
+* Database connection to the database no longer opens on the main thread. Its now created when its needed per function, then process the data queries and handles cursor and database connection termination independently within the function
 
 ## properties.json
 
@@ -33,4 +34,4 @@
 * Autosaving is included in the change*
 * Must be created as an Instance first**
 * Must obtain Modpack from the Curseforge Website or the Curseforge Launcher***
-* Settings from snapshots that are under a different name or removed in the final release won't be saved in the current state of the backwards compatibility feature. This is subject to change at a later date****
+* Settings in the server.properties from snapshots that are under a different name or removed in the final release won't be saved in the current state of the backwards compatibility feature. This is subject to change at a later date****
