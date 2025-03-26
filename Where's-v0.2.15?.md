@@ -12,4 +12,4 @@ Yes, the planned features are still going to be implemented, including Curseforg
 
 ## Whats the secret update?
 
-It wouldnt be a secret if i told you now would it?
+It wouldnt be a secret if I told you now would it?
